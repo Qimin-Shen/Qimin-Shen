@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌔 白露落ち、記憶の舟は岸を離る。</strong><br>
+  <strong>🌘 鳥も眠る、夜の底に夢ひとつ。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
-  🌤️ 今日の運勢：小吉 — 细雨润物，蓄势待发。<br>
-  <sub>🗓️ 2026-12-01</sub>
+  🌧️ 今日の運勢：凶 — 凡事不强求，静观其变。<br>
+  <sub>🗓️ 2026-12-02</sub>
 </div>
 <!-- daily-fortune-end -->
 
