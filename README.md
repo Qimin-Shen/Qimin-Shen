@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌗 夢の跡、月だけがすべてを見ていた。</strong><br>
+  <strong>🌑 闇を抱き、光はなお生まれくる。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
-  🌫️ 今日の運勢：末吉 — 运转微妙，勿急勿躁。<br>
-  <sub>🗓️ 2026-12-04</sub>
+  🌞 今日の運勢：中吉 — 有收获，但需谨慎行事。<br>
+  <sub>🗓️ 2026-12-05</sub>
 </div>
 <!-- daily-fortune-end -->
 
