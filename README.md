@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌑 見えぬものこそ、心を照らす。</strong><br>
+  <strong>🌓 静夜に、星の声が胸を打つ。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
   🌧️ 今日の運勢：凶 — 凡事不强求，静观其变。<br>
-  <sub>🗓️ 2026-12-06</sub>
+  <sub>🗓️ 2026-12-07</sub>
 </div>
 <!-- daily-fortune-end -->
 
