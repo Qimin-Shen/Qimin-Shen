@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌓 静夜に、星の声が胸を打つ。</strong><br>
+  <strong>🌖 泡沫のごとく、想いは昇華す。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
-  🌧️ 今日の運勢：凶 — 凡事不强求，静观其变。<br>
-  <sub>🗓️ 2026-12-07</sub>
+  🌫️ 今日の運勢：末吉 — 运转微妙，勿急勿躁。<br>
+  <sub>🗓️ 2026-12-08</sub>
 </div>
 <!-- daily-fortune-end -->
 
