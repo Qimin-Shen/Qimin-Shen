@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌖 泡沫のごとく、想いは昇華す。</strong><br>
+  <strong>🌗 夢の跡、月だけがすべてを見ていた。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
-  🌫️ 今日の運勢：末吉 — 运转微妙，勿急勿躁。<br>
-  <sub>🗓️ 2026-12-08</sub>
+  🌤️ 今日の運勢：小吉 — 细雨润物，蓄势待发。<br>
+  <sub>🗓️ 2026-12-09</sub>
 </div>
 <!-- daily-fortune-end -->
 
