@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌗 夢の跡、月だけがすべてを見ていた。</strong><br>
+  <strong>🌘 鳥も眠る、夜の底に夢ひとつ。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
   🌤️ 今日の運勢：小吉 — 细雨润物，蓄势待发。<br>
-  <sub>🗓️ 2026-12-09</sub>
+  <sub>🗓️ 2026-12-10</sub>
 </div>
 <!-- daily-fortune-end -->
 
