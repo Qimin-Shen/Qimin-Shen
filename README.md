@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌑 見えぬものこそ、心を照らす。</strong><br>
+  <strong>🌗 夢の跡、月だけがすべてを見ていた。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
   🌞 今日の運勢：中吉 — 有收获，但需谨慎行事。<br>
-  <sub>🗓️ 2026-12-15</sub>
+  <sub>🗓️ 2026-12-16</sub>
 </div>
 <!-- daily-fortune-end -->
 
