@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌕 雲を割り、白き月、ただ独り。</strong><br>
+  <strong>🌗 夢の跡、月だけがすべてを見ていた。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
-  🌫️ 今日の運勢：末吉 — 运转微妙，勿急勿躁。<br>
-  <sub>🗓️ 2026-12-21</sub>
+  🌟 今日の運勢：大吉 — 万事順調、心静如水。<br>
+  <sub>🗓️ 2026-12-22</sub>
 </div>
 <!-- daily-fortune-end -->
 
