@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌕 雲を割り、白き月、ただ独り。</strong><br>
+  <strong>🌖 泡沫のごとく、想いは昇華す。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
-  🌧️ 今日の運勢：凶 — 凡事不强求，静观其变。<br>
-  <sub>🗓️ 2026-12-24</sub>
+  🌞 今日の運勢：中吉 — 有收获，但需谨慎行事。<br>
+  <sub>🗓️ 2026-12-25</sub>
 </div>
 <!-- daily-fortune-end -->
 
