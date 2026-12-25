@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌖 泡沫のごとく、想いは昇華す。</strong><br>
+  <strong>🌑 見えぬものこそ、心を照らす。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
-  🌞 今日の運勢：中吉 — 有收获，但需谨慎行事。<br>
-  <sub>🗓️ 2026-12-25</sub>
+  🌤️ 今日の運勢：小吉 — 细雨润物，蓄势待发。<br>
+  <sub>🗓️ 2026-12-26</sub>
 </div>
 <!-- daily-fortune-end -->
 
