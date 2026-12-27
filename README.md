@@ -27,7 +27,7 @@
   <strong>🌑 闇を抱き、光はなお生まれくる。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
   🌫️ 今日の運勢：末吉 — 运转微妙，勿急勿躁。<br>
-  <sub>🗓️ 2026-12-27</sub>
+  <sub>🗓️ 2026-12-28</sub>
 </div>
 <!-- daily-fortune-end -->
 
