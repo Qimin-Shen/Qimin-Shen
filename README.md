@@ -24,10 +24,10 @@
 
 <!-- daily-fortune-start -->
 <div align="center">
-  <strong>🌓 静夜に、星の声が胸を打つ。</strong><br>
+  <strong>🌘 鳥も眠る、夜の底に夢ひとつ。</strong><br>
   <sub>☾ ─── ✦ ─── ☽</sub><br>
   🌞 今日の運勢：中吉 — 有收获，但需谨慎行事。<br>
-  <sub>🗓️ 2027-01-01</sub>
+  <sub>🗓️ 2027-01-02</sub>
 </div>
 <!-- daily-fortune-end -->
 
